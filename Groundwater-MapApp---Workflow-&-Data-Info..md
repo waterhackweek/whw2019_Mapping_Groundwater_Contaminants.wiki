@@ -21,7 +21,9 @@
         -  Wells with sampling depth info. : _____  [x %]
         -  Wells with well depth info. : 100 % ??
 
-    - Dataset time frame : 1916-2018 (102 years)
+    - Time-Related Characteristics 
+        - Dataset time frame : 1916-2018 (102 years)
+        - Frequency of data collection: (# of data entries/year)
         - Years with logged (non-null) data for majority of wells : _____
         
     - Geospatial Coverage 
