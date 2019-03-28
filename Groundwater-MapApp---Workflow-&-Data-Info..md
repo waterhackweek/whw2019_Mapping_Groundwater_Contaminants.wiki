@@ -20,6 +20,7 @@
     - Total # of monitoring locations (i.e., wells) in CA :  _____
         -  Wells with sampling depth info. : _____  [x %]
         -  Wells with well depth info. : 100 % ??
+
     - Dataset time frame : 1916-2018 (102 years)
         - Years with logged (non-null) data for majority of wells : _____
         
