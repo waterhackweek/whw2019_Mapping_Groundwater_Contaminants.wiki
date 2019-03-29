@@ -29,3 +29,5 @@
     - Geospatial Coverage 
         - # Counties with reported groundwater data: ____ [% of total counties]
         
+
+![The spatial extent of As and NO<sub>3</sub><sup>-</sup> throughout the Central Valley aquifer system throughout the recent CA drought (2011-2017).](https://www.hydroshare.org/resource/8c245acb6eaa4a319552f0be3106af95/data/contents/CA_drought_CentralValleyAq_As_NO3.png)
